@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parts ConnectSA — Automotive Parts &amp; Accessories</title>
+<meta name="description" content="Parts ConnectSA supplies quality automotive parts, accessories and workshop essentials with fast nationwide delivery across South Africa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ===== Announcement ===== -->
+<div class="announce">
+  Free delivery on orders over <strong>R1 500</strong> &nbsp;·&nbsp; 30-day returns
+</div>
+
+<!-- ===== Header ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="container-x">
+    <div class="nav-inner">
+      <a href="index.html" class="brand brand-logo" aria-label="Parts ConnectSA home"><img src="img/parts-connectsa-mark.jpg" alt=""><span class="brand-name">Parts ConnectSA</span></a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html#new" aria-current="page">New Parts</a></li>
+          <li><a href="index.html#shop">Engine</a></li>
+          <li><a href="index.html#shop">Brakes</a></li>
+          <li><a href="index.html#shop">Accessories</a></li>
+          <li><a href="index.html#lookbook">Vehicle Brands</a></li>
+          <li><a href="index.html#sale" class="text-wine">Deals</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <a href="#" class="icon-btn" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        </a>
+        <button class="icon-btn cart-pill" id="cartOpen" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count" id="cartCount" aria-hidden="true">0</span>
+        </button>
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search panel -->
+  <div class="search-panel" id="searchPanel" role="dialog" aria-label="Search products">
+    <div class="container-x">
+      <form class="search-form" role="search" onsubmit="return false;">
+        <svg viewBox="0 0 24 24" width="26" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="searchInput" placeholder="Search parts, brands or part numbers…" autocomplete="off" aria-label="Search products">
+        <button type="button" class="icon-btn" id="searchClose" aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </form>
+      <div class="search-suggest">
+        <span>Popular:</span>
+        <a href="#shop">Brake pads</a>
+        <a href="#shop">Oil filters</a>
+        <a href="#shop">Car batteries</a>
+        <a href="#shop">Spark plugs</a>
+        <a href="#sale">Deals under R500</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Mobile nav ===== -->
+<div class="scrim" id="scrim"></div>
+<aside class="mobile-nav" id="mobileNav" aria-label="Mobile menu">
+  <div class="mobile-nav-head">
+    <span class="brand brand-logo"><img src="img/parts-connectsa-mark.jpg" alt=""><span class="brand-name">Parts ConnectSA</span></span>
+    <button class="icon-btn" id="navClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <ul>
+    <li><a href="index.html#new">New Parts</a></li>
+    <li><a href="index.html#shop">Engine</a></li>
+    <li><a href="index.html#shop">Brakes</a></li>
+    <li><a href="index.html#shop">Accessories</a></li>
+    <li><a href="index.html#shop">Workshop</a></li>
+    <li><a href="index.html#lookbook">Vehicle Brands</a></li>
+    <li><a href="index.html#sale" class="text-wine">Deals</a></li>
+  </ul>
+  <div class="mobile-nav-foot">
+    <p>Free delivery over R1 500 · 30-day returns</p>
+    <p>hello@partsconnectsa.com</p>
+  </div>
+</aside>
+
+<main id="main">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow season">Trusted automotive parts</span>
+        <h1 class="hero-title">The right part.<em> The right fit.</em></h1>
+        <p>Find quality replacement parts and accessories for your vehicle. Filter by make, model and year to get to the right part faster.</p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn-v btn-lg">Shop parts</a>
+          <a href="#categories" class="link-underline">Find by category
+            <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=85" alt="Mechanic working on a vehicle in a workshop" width="900" height="820" fetchpriority="high">
+        <div class="hero-tag">
+          <div class="p-name">OE-quality replacement parts</div>
+          <div class="p-price">Fitment checked</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-marquee" aria-hidden="true">
+      <div class="track">
+        <span>Nationwide delivery</span><span>Quality guaranteed</span><span>Easy 30-day returns</span><span>Fitment support</span>
+        <span>Nationwide delivery</span><span>Quality guaranteed</span><span>Easy 30-day returns</span><span>Fitment support</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Categories ===== -->
+  <section class="section" id="categories" aria-labelledby="cat-h">
+    <div class="container-x">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Shop by category</span>
+          <h2 class="section-title" id="cat-h">Shop by category</h2>
+        </div>
+        <a href="#shop" class="link-underline">All products
+          <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="cat-grid">
+        <a href="#shop" class="cat-tile reveal">
+          <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=420&q=80" alt="Engine bay and mechanical repair" width="420" height="560" loading="lazy">
+          <div class="cat-label"><div><h3>Engine</h3><span class="count">1,240 parts</span></div>
+            <span class="go"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a href="#shop" class="cat-tile reveal reveal-d1">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=420&q=80" alt="Modern car showing brake and wheel assembly" width="420" height="560" loading="lazy">
+          <div class="cat-label"><div><h3>Brakes</h3><span class="count">860 parts</span></div>
+            <span class="go"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a href="#shop" class="cat-tile reveal reveal-d2">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=420&q=80" alt="Performance car exterior accessories" width="420" height="560" loading="lazy">
+          <div class="cat-label"><div><h3>Accessories</h3><span class="count">620 parts</span></div>
+            <span class="go"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a href="#shop" class="cat-tile reveal reveal-d3">
+          <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=420&q=80" alt="Workshop tools and automotive equipment" width="420" height="560" loading="lazy">
+          <div class="cat-label"><div><h3>Workshop</h3><span class="count">340 products</span></div>
+            <span class="go"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Featured product grid ===== -->
+  <section class="section section-tight" id="shop" aria-labelledby="shop-h">
+    <div class="container-x">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Popular now</span>
+          <h2 class="section-title" id="shop-h">Top-selling parts</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter products by category">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="engine" role="tab" aria-selected="false">Engine</button>
+          <button class="filter-btn" data-filter="brakes" role="tab" aria-selected="false">Brakes</button>
+          <button class="filter-btn" data-filter="electrical" role="tab" aria-selected="false">Electrical</button>
+          <button class="filter-btn" data-filter="accessories" role="tab" aria-selected="false">Accessories</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product-card reveal" data-cat="brakes" data-id="ceramic-brake-pads" data-name="Ceramic Brake Pad Set" data-price="1899" data-img="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=420&q=80"><div class="pc-media"><div class="pc-badges"><span class="badge-v sale">-15%</span></div><button class="pc-wish" aria-label="Save Ceramic Brake Pad Set"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=420&q=80" alt="Ceramic brake pad set" width="420" height="560" loading="lazy"><div class="pc-add"><button class="btn-v btn-block js-add" data-id="ceramic-brake-pads" data-name="Ceramic Brake Pad Set" data-price="1899" data-img="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=420&q=80" data-variant="Front axle">Add to cart</button></div></div><div class="pc-info"><span class="pc-cat">Brakes · Brake pads</span><h3 class="pc-name"><a href="product.html">Ceramic Brake Pad Set</a></h3><div class="pc-price"><span class="now on-sale">R1,899</span><span class="was">R2,235</span></div></div></article>
+        <article class="product-card reveal reveal-d1" data-cat="engine" data-id="oil-filter" data-name="Premium Oil Filter" data-price="285" data-img="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=420&q=80"><div class="pc-media"><button class="pc-wish" aria-label="Save Premium Oil Filter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=420&q=80" alt="Premium engine oil filter" width="420" height="560" loading="lazy"><div class="pc-add"><button class="btn-v btn-block js-add" data-id="oil-filter" data-name="Premium Oil Filter" data-price="285" data-img="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=420&q=80" data-variant="Universal">Add to cart</button></div></div><div class="pc-info"><span class="pc-cat">Engine · Filters</span><h3 class="pc-name"><a href="product.html">Premium Oil Filter</a></h3><div class="pc-price"><span class="now">R285</span></div></div></article>
+        <article class="product-card reveal reveal-d2" data-cat="electrical" data-id="agm-battery" data-name="12V AGM Car Battery" data-price="3499" data-img="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=420&q=80"><div class="pc-media"><div class="pc-badges"><span class="badge-v new">New</span></div><button class="pc-wish" aria-label="Save 12V AGM Car Battery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=420&q=80" alt="12 volt AGM car battery" width="420" height="560" loading="lazy"><div class="pc-add"><button class="btn-v btn-block js-add" data-id="agm-battery" data-name="12V AGM Car Battery" data-price="3499" data-img="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=420&q=80" data-variant="70Ah">Add to cart</button></div></div><div class="pc-info"><span class="pc-cat">Electrical · Batteries</span><h3 class="pc-name"><a href="product.html">12V AGM Car Battery</a></h3><div class="pc-price"><span class="now">R3,499</span></div></div></article>
+        <article class="product-card reveal reveal-d3" data-cat="engine" data-id="iridium-spark-plugs" data-name="Iridium Spark Plug Set" data-price="799" data-img="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=420&q=80"><div class="pc-media"><button class="pc-wish" aria-label="Save Iridium Spark Plug Set"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=420&q=80" alt="Iridium spark plug set" width="420" height="560" loading="lazy"><div class="pc-add"><button class="btn-v btn-block js-add" data-id="iridium-spark-plugs" data-name="Iridium Spark Plug Set" data-price="799" data-img="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=420&q=80" data-variant="Set of 4">Add to cart</button></div></div><div class="pc-info"><span class="pc-cat">Engine · Ignition</span><h3 class="pc-name"><a href="product.html">Iridium Spark Plug Set</a></h3><div class="pc-price"><span class="now">R799</span></div></div></article>
+        <article class="product-card reveal" data-cat="accessories" data-id="dash-camera" data-name="Dual-Channel Dash Camera" data-price="2199" data-img="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=420&q=80"><div class="pc-media"><div class="pc-badges"><span class="badge-v sale">-20%</span></div><button class="pc-wish" aria-label="Save Dual-Channel Dash Camera"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=420&q=80" alt="Dual channel dash camera" width="420" height="560" loading="lazy"><div class="pc-add"><button class="btn-v btn-block js-add" data-id="dash-camera" data-name="Dual-Channel Dash Camera" data-price="2199" data-img="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=420&q=80" data-variant="4K front + rear">Add to cart</button></div></div><div class="pc-info"><span class="pc-cat">Accessories · Cameras</span><h3 class="pc-name"><a href="product.html">Dual-Channel Dash Camera</a></h3><div class="pc-price"><span class="now on-sale">R2,199</span><span class="was">R2,749</span></div></div></article>
+        <article class="product-card reveal reveal-d1" data-cat="brakes" data-id="disc-brake-rotors" data-name="Ventilated Brake Rotor Pair" data-price="2450" data-img="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=420&q=80"><div class="pc-media"><button class="pc-wish" aria-label="Save Ventilated Brake Rotor Pair"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=420&q=80" alt="Ventilated brake rotors" width="420" height="560" loading="lazy"><div class="pc-add"><button class="btn-v btn-block js-add" data-id="disc-brake-rotors" data-name="Ventilated Brake Rotor Pair" data-price="2450" data-img="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=420&q=80" data-variant="Front pair">Add to cart</button></div></div><div class="pc-info"><span class="pc-cat">Brakes · Rotors</span><h3 class="pc-name"><a href="product.html">Ventilated Brake Rotor Pair</a></h3><div class="pc-price"><span class="now">R2,450</span></div></div></article>
+        <article class="product-card reveal reveal-d2" data-cat="engine" data-id="engine-air-filter" data-name="High-Flow Engine Air Filter" data-price="649" data-img="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=420&q=80"><div class="pc-media"><div class="pc-badges"><span class="badge-v new">New</span></div><button class="pc-wish" aria-label="Save High-Flow Engine Air Filter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button><img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=420&q=80" alt="High-flow engine air filter" width="420" height="560" loading="lazy"><div class="pc-add"><button class="btn-v btn-block js-add" data-id="engine-air-filter" data-name="High-Flow Engine Air Filter" data-price="649" data-img="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=420&q=80" data-variant="Reusable">Add to cart</button></div></div><div class="pc-info"><span class="pc-cat">Engine · Filters</span><h3 class="pc-name"><a href="product.html">High-Flow Engine Air Filter</a></h3><div class="pc-price"><span class="now">R649</span></div></div></article>
+        <article class="product-card reveal reveal-d3" data-cat="accessories" data-id="wheel-chock-set" data-name="Heavy-Duty Wheel Chock Set" data-price="399" data-img="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=420&q=80"><div class="pc-media"><button class="pc-wish" aria-label="Save Heavy-Duty Wheel Chock Set"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=420&q=80" alt="Heavy-duty wheel chocks" width="420" height="560" loading="lazy"><div class="pc-add"><button class="btn-v btn-block js-add" data-id="wheel-chock-set" data-name="Heavy-Duty Wheel Chock Set" data-price="399" data-img="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=420&q=80" data-variant="Pair">Add to cart</button></div></div><div class="pc-info"><span class="pc-cat">Workshop · Safety</span><h3 class="pc-name"><a href="product.html">Heavy-Duty Wheel Chock Set</a></h3><div class="pc-price"><span class="now">R399</span></div></div></article>
+      </div>
+      <p id="noResults" class="text-center lede mx-auto" style="display:none; margin-top:2rem;">No parts in this category yet — check back soon.</p>
+    </div>
+  </section>
+
+  <!-- ===== New arrivals scroll snap ===== -->
+  <section class="section" id="new" aria-labelledby="new-h" style="background:var(--paper-2);">
+    <div class="container-x">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Just landed</span>
+          <h2 class="section-title" id="new-h">New parts</h2>
+        </div>
+        <div class="snap-nav">
+          <button id="snapPrev" aria-label="Scroll to previous arrivals"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <button id="snapNext" aria-label="Scroll to next arrivals"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="container-x">
+      <div class="snap-row" id="snapRow">
+        <article class="snap-item">
+          <div class="pc-media">
+            <button class="pc-wish" aria-label="Save Cabin Air Filter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button>
+            <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=300&q=80" alt="Cabin air filter" width="300" height="400" loading="lazy">
+            <div class="pc-add"><button class="btn-v btn-block js-add" data-id="cabin-filter" data-name="Activated Cabin Air Filter" data-price="349" data-img="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=300&q=80" data-variant="Standard">Add to cart</button></div>
+          </div>
+          <div class="pc-info"><span class="pc-cat">Engine · Filters</span><h3 class="pc-name"><a href="product.html">Activated Cabin Air Filter</a></h3><div class="pc-price"><span class="now">R349</span></div></div>
+        </article>
+        <article class="snap-item">
+          <div class="pc-media">
+            <button class="pc-wish" aria-label="Save Wiper Blade Pair"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button>
+            <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=300&q=80" alt="Wiper blade pair" width="300" height="400" loading="lazy">
+            <div class="pc-add"><button class="btn-v btn-block js-add" data-id="wiper-blades" data-name="Aeroflat Wiper Blade Pair" data-price="479" data-img="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=300&q=80" data-variant="24/24 inch">Add to cart</button></div>
+          </div>
+          <div class="pc-info"><span class="pc-cat">Accessories · Wipers</span><h3 class="pc-name"><a href="product.html">Aeroflat Wiper Blade Pair</a></h3><div class="pc-price"><span class="now">R479</span></div></div>
+        </article>
+        <article class="snap-item">
+          <div class="pc-media">
+            <button class="pc-wish" aria-label="Save LED Headlight Kit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button>
+            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=300&q=80" alt="LED headlight kit" width="300" height="400" loading="lazy">
+            <div class="pc-add"><button class="btn-v btn-block js-add" data-id="led-headlights" data-name="LED Headlight Conversion Kit" data-price="1299" data-img="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=300&q=80" data-variant="H7 6000K">Add to cart</button></div>
+          </div>
+          <div class="pc-info"><span class="pc-cat">Electrical · Lighting</span><h3 class="pc-name"><a href="product.html">LED Headlight Conversion Kit</a></h3><div class="pc-price"><span class="now">R1,299</span></div></div>
+        </article>
+        <article class="snap-item">
+          <div class="pc-media">
+            <button class="pc-wish" aria-label="Save Jump Starter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button>
+            <img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=300&q=80" alt="Portable jump starter" width="300" height="400" loading="lazy">
+            <div class="pc-add"><button class="btn-v btn-block js-add" data-id="jump-starter" data-name="Portable Lithium Jump Starter" data-price="1899" data-img="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=300&q=80" data-variant="2000A">Add to cart</button></div>
+          </div>
+          <div class="pc-info"><span class="pc-cat">Electrical · Starting</span><h3 class="pc-name"><a href="product.html">Portable Lithium Jump Starter</a></h3><div class="pc-price"><span class="now">R1,899</span></div></div>
+        </article>
+        <article class="snap-item">
+          <div class="pc-media">
+            <div class="pc-badges"><span class="badge-v new">New</span></div>
+            <button class="pc-wish" aria-label="Save Synthetic Engine Oil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button>
+            <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=300&q=80" alt="Synthetic engine oil" width="300" height="400" loading="lazy">
+            <div class="pc-add"><button class="btn-v btn-block js-add" data-id="synthetic-oil" data-name="Full Synthetic Engine Oil" data-price="899" data-img="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=300&q=80" data-variant="5W-30 · 5L">Add to cart</button></div>
+          </div>
+          <div class="pc-info"><span class="pc-cat">Engine · Lubricants</span><h3 class="pc-name"><a href="product.html">Full Synthetic Engine Oil</a></h3><div class="pc-price"><span class="now">R899</span></div></div>
+        </article>
+        <article class="snap-item">
+          <div class="pc-media">
+            <button class="pc-wish" aria-label="Save Hydraulic Jack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20s-7-4.5-9.5-9C1 8 2.5 4.5 6 4.5c2 0 3 1.2 3.8 2.3C10.6 5.7 11.7 4.5 13.7 4.5c3.5 0 5 3.5 3.5 6.5C15.7 15.5 12 20 12 20Z"/></svg></button>
+            <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=300&q=80" alt="Hydraulic workshop jack" width="300" height="400" loading="lazy">
+            <div class="pc-add"><button class="btn-v btn-block js-add" data-id="hydraulic-jack" data-name="Low-Profile Hydraulic Jack" data-price="2499" data-img="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=300&q=80" data-variant="2.5 ton">Add to cart</button></div>
+          </div>
+          <div class="pc-info"><span class="pc-cat">Workshop · Lifting</span><h3 class="pc-name"><a href="product.html">Low-Profile Hydraulic Jack</a></h3><div class="pc-price"><span class="now">R2,499</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Lookbook ===== -->
+  <section class="section lookbook" id="lookbook" aria-labelledby="look-h">
+    <div class="container-x">
+      <div class="section-head center reveal">
+        <span class="eyebrow center">The AW journal</span>
+        <h2 class="section-title" id="look-h">Built for every journey</h2>
+      </div>
+      <div class="look-grid">
+        <article class="look-card reveal">
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=640&q=85" alt="Vehicle ready for daily driving" width="640" height="800" loading="lazy">
+          <div class="look-body">
+            <h3>Daily Driver Essentials</h3>
+            <p>Reliable braking, filtration and electrical parts to keep your everyday vehicle ready for the road.</p>
+            <a href="#shop" class="btn-v btn-light">Shop essentials</a>
+          </div>
+        </article>
+        <article class="look-card reveal reveal-d1">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=640&q=85" alt="Vehicle prepared for touring and adventure" width="640" height="800" loading="lazy">
+          <div class="look-body">
+            <h3>Adventure Ready</h3>
+            <p>Workshop gear and accessories prepared for towing, touring and life beyond the city.</p>
+            <a href="#shop" class="btn-v btn-light">Shop adventure parts</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Promo / countdown ===== -->
+  <section class="section-tight promo-strip" id="sale" aria-labelledby="promo-h">
+    <div class="container-x">
+      <div class="promo-inner">
+        <div>
+          <span class="eyebrow center" style="color:#f3d6da; justify-content:flex-start;">Parts weekend</span>
+          <h2 id="promo-h">Up to 30% off selected parts</h2>
+          <p>Workshop-tested deals on brakes, filters and accessories. Ends when the clock runs out.</p>
+        </div>
+        <div class="countdown" id="countdown" role="timer" aria-label="Sale countdown">
+          <div class="cd-unit"><span class="num" data-cd="days">02</span><span class="lab">Days</span></div>
+          <div class="cd-unit"><span class="num" data-cd="hours">00</span><span class="lab">Hours</span></div>
+          <div class="cd-unit"><span class="num" data-cd="mins">00</span><span class="lab">Mins</span></div>
+          <div class="cd-unit"><span class="num" data-cd="secs">00</span><span class="lab">Secs</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Brand values ===== -->
+  <section class="section" aria-labelledby="values-h">
+    <div class="container-x">
+      <div class="section-head center reveal">
+        <span class="eyebrow center">Why Parts ConnectSA</span>
+        <h2 class="section-title" id="values-h">Built for confidence on every road</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h13v8H3zM16 11h3l2 3v2h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div>
+          <h3>Fast nationwide delivery</h3>
+          <p>Complimentary delivery on qualifying orders over R1 500, with secure tracking door to door.</p>
+        </div>
+        <div class="value-card reveal reveal-d1">
+          <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v4h4"/></svg></div>
+          <h3>30-day easy returns</h3>
+          <p>Incorrect or unwanted parts can be returned within 30 days in original, unused condition.</p>
+        </div>
+        <div class="value-card reveal reveal-d2">
+          <div class="value-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Fitment support</h3>
+          <p>Our team helps confirm compatibility before you order, reducing returns and workshop delays.</p>
+        </div>
+      </div>
+
+      <div class="stats-row reveal" style="margin-top:clamp(3rem,6vw,5rem);" id="stats">
+        <div class="stat"><div class="num" data-count="9">0</div><div class="lab">Provinces delivered</div></div>
+        <div class="stat"><div class="num" data-count="18" data-suffix="K">0</div><div class="lab">Five-star reviews</div></div>
+        <div class="stat"><div class="num" data-count="96" data-suffix="%">0</div><div class="lab">Fitment accuracy</div></div>
+        <div class="stat"><div class="num" data-count="12">0</div><div class="lab">Years in automotive</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="section" style="background:var(--paper-2);" aria-labelledby="testi-h">
+    <div class="container-x">
+      <div class="section-head center reveal">
+        <span class="eyebrow center">Loved by customers</span>
+        <h2 class="section-title" id="testi-h">Trusted by South African drivers</h2>
+      </div>
+      <div class="testi reveal">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-slide active">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testi-quote">The brake parts matched my bakkie perfectly and arrived the next day. Fitment support gave me the confidence to order the right kit.</p>
+            <div class="testi-who"><img src="img/review-1.jpg" alt="Portrait of a Parts ConnectSA customer" width="46" height="46" loading="lazy"><div><div class="n">Thabo M.</div><div class="r">Verified buyer · Johannesburg</div></div></div>
+          </div>
+          <div class="testi-slide">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testi-quote">Good prices and clear part descriptions. The battery was fully charged and the delivery team kept me updated all the way.</p>
+            <div class="testi-who"><img src="img/review-2.jpg" alt="Portrait of a Parts ConnectSA customer" width="46" height="46" loading="lazy"><div><div class="n">Anja van Dyk</div><div class="r">Verified buyer · Pretoria</div></div></div>
+          </div>
+          <div class="testi-slide">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="testi-quote">I use Parts ConnectSA for regular service filters and workshop supplies. Competitive prices and consistently reliable stock.</p>
+            <div class="testi-who"><img src="img/review-3.jpg" alt="Portrait of a Parts ConnectSA customer" width="46" height="46" loading="lazy"><div><div class="n">Priya Naidoo</div><div class="r">Verified buyer · Durban</div></div></div>
+          </div>
+        </div>
+        <div class="testi-dots" id="testiDots" role="tablist" aria-label="Choose testimonial">
+          <button class="active" aria-label="Testimonial 1"></button>
+          <button aria-label="Testimonial 2"></button>
+          <button aria-label="Testimonial 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Newsletter ===== -->
+  <section class="section newsletter" aria-labelledby="nl-h">
+    <div class="container-x">
+      <div class="nl-inner reveal">
+        <span class="eyebrow center">Join the workshop list</span>
+        <h2 class="section-title" id="nl-h">Get R150 off your first order</h2>
+        <p class="lede mx-auto" style="margin-top:0.8rem;">Part launch alerts, fitment guides and members-only deals, sent to your inbox.</p>
+        <form class="nl-form" id="nlForm" novalidate>
+          <input type="email" id="nlEmail" placeholder="Your email address" required aria-label="Email address">
+          <button type="submit" class="btn-v btn-wine">Subscribe</button>
+        </form>
+        <p class="nl-ok" id="nlOk">Thanks — check your inbox to confirm and claim your code.</p>
+        <p class="nl-note">By subscribing you agree to our privacy policy. Unsubscribe anytime.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="site-footer">
+  <div class="container-x">
+    <div class="footer-top">
+      <div>
+        <span class="brand brand-logo"><img src="img/parts-connectsa-mark.jpg" alt=""><span class="brand-name">Parts ConnectSA</span></span>
+        <p class="footer-about">Quality automotive parts and workshop essentials, backed by accurate fitment support and nationwide delivery.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Parts ConnectSA on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Parts ConnectSA on Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 20c1-3 2-6 2-6M12 3a7 7 0 0 0-3 13c-.2-1 .1-2 .4-3 .3-1 1-4 1-4a2.4 2.4 0 0 1-.2-1c0-1 .6-1.8 1.4-1.8.7 0 1 .5 1 1.1 0 .7-.4 1.7-.7 2.7-.2.8.4 1.5 1.2 1.5 1.5 0 2.5-1.9 2.5-4.1C16.6 6.6 15 5 12.8 5"/></svg></a>
+          <a href="#" aria-label="Parts ConnectSA on TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M15 4c.4 2.3 1.9 3.8 4 4v3c-1.7 0-3-.5-4-1.2V16a5 5 0 1 1-5-5v3a2 2 0 1 0 2 2V4z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="index.html#new">New Parts</a></li>
+          <li><a href="index.html#shop">Engine</a></li>
+          <li><a href="index.html#shop">Brakes</a></li>
+          <li><a href="index.html#shop">Electrical</a></li>
+          <li><a href="index.html#sale">Deals</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Shipping &amp; Delivery</a></li>
+          <li><a href="#">Returns &amp; Exchanges</a></li>
+          <li><a href="#">Fitment Guide</a></li>
+          <li><a href="#">Track Your Order</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 6l8 6 8-6M4 6h16v12H4z"/></svg><span>hello@partsconnectsa.com</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4l3 1 1 4-2 1a11 11 0 0 0 5 5l1-2 4 1 1 3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg><span>+27 11 555 0188</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-7-5.2-7-11a7 7 0 0 1 14 0c0 5.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Johannesburg, South Africa</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Parts ConnectSA. All rights reserved.</p>
+      <div class="footer-pay">
+        <span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Klarna</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Cart drawer (shared markup) ===== -->
+<div class="scrim" id="cartScrim"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" role="dialog" aria-modal="true">
+  <div class="cart-head">
+    <h2>Your Cart <span class="qty-note" id="cartQtyNote">0 items</span></h2>
+    <button class="icon-btn" id="cartClose" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="cart-free">
+    <span id="cartFreeMsg"><strong>R1,500</strong> away from free delivery</span>
+    <div class="cart-progress"><span id="cartProgress"></span></div>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty" id="cartEmpty">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <p>Your cart is empty.<br>Find the right part for your vehicle.</p>
+      <button class="btn-v btn-ghost" id="cartEmptyShop">Start shopping</button>
+    </div>
+  </div>
+  <div class="cart-foot" id="cartFoot" hidden>
+    <div class="cart-sub"><span class="l">Subtotal</span><span class="v" id="cartSubtotal">R0</span></div>
+    <p class="cart-ship-note">Shipping &amp; taxes calculated at checkout.</p>
+    <button class="btn-v btn-wine btn-block btn-lg">Checkout</button>
+    <div class="cart-continue"><button id="cartContinue">Continue shopping</button></div>
+  </div>
+</aside>
+
+<!-- ===== Toast ===== -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+  <span id="toastMsg">Added to cart</span>
+</div>
+
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
