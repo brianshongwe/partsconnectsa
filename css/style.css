@@ -11,7 +11,7 @@ html:not(.js) .reveal,html:not(.js) [class*="reveal"]{opacity:1!important;transf
   /* Palette */
   --ink: #171a1f;          /* technical near-black */
   --ink-soft: #30343b;
-  --wine: #d33a2c;         /* performance red */
+  --wine: #808080;         /* neutral gray */
   --wine-deep: #a92a20;
   --wine-tint: #f5e4e1;
   --paper: #f3f4f5;        /* cool workshop white */
